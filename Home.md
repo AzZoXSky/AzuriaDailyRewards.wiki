@@ -33,6 +33,7 @@ DailyRewards est un plugin Minecraft 1.20 qui permet aux joueurs de réclamer un
 
 # Config.yml : 
 ![image](https://github.com/user-attachments/assets/0f23134f-c1f4-4f50-9b9d-04036850a0f5)
+respecter l'ordre dans l'exemple ! Attention si vous utiliser une commandes + un items en récompense veuillez bien faire comme dans l'exemple pour éviter tout problème !
 
 # Messages.yml : 
-![image](https://github.com/user-attachments/assets/c8ed4d28-d6ce-4b83-8d00-cf2ca70730c1)
+Plugin traduit en français vous pouvez traduire le GUI et les messages chat !
