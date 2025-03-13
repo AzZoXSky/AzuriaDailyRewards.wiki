@@ -1,3 +1,5 @@
+
+***
 AzuriaDailyRewards 
 
 DailyRewards est un plugin Minecraft 1.20 qui permet aux joueurs de réclamer une récompense quotidienne en un simple clic ! 
@@ -32,19 +34,5 @@ DailyRewards est un plugin Minecraft 1.20 qui permet aux joueurs de réclamer un
 # Config.yml : 
 ![image](https://github.com/user-attachments/assets/0f23134f-c1f4-4f50-9b9d-04036850a0f5)
 
-Si vous souhaitez donner simplement un items en récompense : 
- - item: STONE (nom de l'item)
-  amount: 19 (nombre à donner)
-  chance: 20 (chance d'obtenir la récompense)
-
-Pour definir le joueur utilisé : {player}
-Si vous voulez simplement utiliser une commande vous pouvez utiliser :
- - commands : eco give {player} 500 (votre commande)
-  chance : 30 (chance d'obtenir la récompense)
-
-Pour definir le joueur utilisé : {player}
-Si vous voulez utiliser une commande + un itemss vous pouvez utiliser :
- - item: GOLD_INGOT (nom de l'item)
-  amount: 1 (nombre à donner)
-  commands: eco give {player} 100 (votre commande)
-  chance: 50 (chance d'obtenir la récompense)
+# Messages.yml : 
+![image](https://github.com/user-attachments/assets/c8ed4d28-d6ce-4b83-8d00-cf2ca70730c1)
